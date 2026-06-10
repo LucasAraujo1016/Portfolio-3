@@ -32,15 +32,18 @@ Busco continuamente aprender novas tecnologias e desenvolver ainda mais o trabal
   <img src="https://skillicons.dev/icons?i=css" height="40" alt="css3 logo"  />
   <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
   <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
+  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
   <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
   <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />  
   <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
   <img src="https://skillicons.dev/icons?i=flask" height="40" alt="flask logo" />
   <img src="https://skillicons.dev/icons?i=java" height="42" alt="java logo" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="42" alt="cpp logo" />
   <img src="https://skillicons.dev/icons?i=spring" height="42" alt="spring logo" />
   <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
   <img src="https://skillicons.dev/icons?i=mongodb" height="40" alt="mongodb logo" />
+  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="aws logo" />
   <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
   <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo" />
 </div>
@@ -222,6 +225,71 @@ Nesse projeto tive como principal função atuar como **Scrum Master**, sendo re
 > Organização e planejamento: Como scrum master tive uma visão mais ampla de toda a equipe, devido à dificuldade apresentada nesse projeto eu consegui perceber como a organização e o planejamento são até mais importantes que o desenvolvimento em si, entendendo como uma preparação prévia muda completamente o andamento das sprints. Acopanhando assim mais de perto a criação da documentação.
 
 > Comunicação: Como scrum master foi onde mais desenvolvi minhas habilidades de comunicação, pela responsabilidade de ajustar o processo precisei me comunicar mais do que estava acostumado com os membros de minha equipe, indo além da barreira da vergonha lutei contra minhas dificuldades de comunicação aprendendo mais do que em experiências anteriores. Realizei reuniões mais frequentes para melhor acompanhamento da equipe, alem de ajudar na distribuição de tarefas para que nenhum membro da equipe ficasse sobrecarregado ou com poucas tarefas, organizando elas por dificuldade.
+
+<br>
+
+</details>
+
+<details>
+  <summary><strong>API-FATEC | 2026-1 (4º Semestre)</strong></summary>
+  
+### 💡 API-FATEC | 2026-1 (4º Semestre)
+
+> **Status do Projeto: Concluído**
+Cliente: Parceiro Acadêmico, Empresa **Tecsus**. <br>
+
+Perante as constantes mudanças climáticas, é de extrema importância monitorar cada detalhe do nosso ambiente, evitando surpresas e permitindo o preparo e a adaptação diante de imprevistos.
+
+Visando solucionar esse problema recorrente, a **Tecsus** propôs um método eficiente de monitoramento: estações meteorológicas integradas a um sistema IoT. Elas captam dados ambientais por meio de sensores, possibilitando a coleta de um grande volume de informações.
+
+Como equipe de desenvolvimento, criamos o **Sky Emperor**, uma plataforma que torna visuais as informações coletadas pelas estações cadastradas. Fomos responsáveis por estruturar todo o fluxo, desde a coleta dos dados até a entrega ao usuário final, utilizando uma infraestrutura planejada para ser altamente eficiente e evitar a perda de informações.
+
+Nossa aplicação foca especificamente em iniciativas privadas. Por esse motivo, o controle de acesso é rigoroso, sendo restrito aos membros autorizados das organizações parceiras e não liberado para o público geral.
+
+<a href="https://github.com/Inception-Fatec/api-4">
+    <img src="https://skillicons.dev/icons?i=github" height="40">
+</a>
+<details>
+  <summary>Imagem do Projeto</summary>
+  <img src="./img/API-4.jpg" />
+</details>
+
+---
+
+#### Contribuições Pessoais
+
+Neste projeto, atuei ativamente no time de desenvolvimento, participando de tarefas tanto no front-end quanto no back-end. Minha principal responsabilidade foi o desenvolvimento do fluxo de Publisher e Subscriber no broker EMQX Cloud através do protocolo MQTT.
+
+- Desenvolvimento da **Página de Login**: Criação da interface de autenticação utilizando o framework Next.js, seguindo fielmente o padrão visual e arquitetural estabelecido pela equipe.
+
+- Desenvolvimento do **Subscriber**: Implementação do serviço de escuta (subscriber) no broker para capturar os dados trafegados e garantir o armazenamento correto no banco de dados não relacional.
+
+- Desenvolvimento do **Publisher**: Programação do fluxo de envio de dados (publisher) a partir de um sensor de temperatura e umidade conectado a uma placa ESP-32.
+
+#### Tecnologias Utilizadas
+
+<img src="https://skillicons.dev/icons?i=nextjs" height="40"/>
+<img src="https://skillicons.dev/icons?i=react" height="40"/>
+<img src="https://skillicons.dev/icons?i=typescript" height="40"/>
+<img src="https://skillicons.dev/icons?i=tailwind" height="40"/>
+<img src="https://skillicons.dev/icons?i=nodejs" height="40"/>
+<img src="https://skillicons.dev/icons?i=cpp" height="40"/>
+<img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/emqx.svg" height="40">
+<img src="https://skillicons.dev/icons?i=docker" height="40"/>
+<img src="https://skillicons.dev/icons?i=aws" height="40"/>
+
+#### Hard Skills Desenvolvidas
+
+- c++/docker/aws: Realizo com auxílio.
+- Next.js/emqx: Realizo com autonomia.
+
+#### Soft Skills Desenvolvidas
+
+> Pensamento Analítico e Resolução de Problemas: A responsabilidade de interligar o hardware (ESP-32) ao banco de dados através do broker EMQX exigiu uma postura extremamente analítica. Lidar com o fluxo de dados em tempo real me forçou a entender não apenas a minha entrega isolada, mas o impacto de cada linha de código na estabilidade da aplicação, desenvolvendo uma visão lógica e focada na raiz dos problemas técnicos.
+
+> Trabalho em Equipe e Sincronia Multidisciplinar: Atuar nas duas pontas do projeto (front-end com Next.js e back-end/IoT com MQTT) exigiu uma comunicação técnica precisa com os outros desenvolvedores. Aprendi a alinhar contratos de dados de forma clara para que a integração entre a captação dos sensores, a API em Java e a interface visual acontecesse sem ruídos ou atrasos nas sprints.
+
+> Resiliência Técnica e Orientação a Resultados: Desenvolver para IoT e sistemas de mensageria significa lidar constantemente com instabilidades de conexão e tratamento de falhas. Manter o foco na entrega de uma plataforma robusta para o setor privado, mesmo diante da necessidade de refatorar regras de negócio e ajustar o fluxo de dados, solidificou minha capacidade de manter a calma e a produtividade sob pressão.
 
 <br>
 
